@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Caches / model weights
+.cache/
+*.pth
+*.pt
+
+# Sample photographs (private) — keep the folder, ignore its contents
+samples/*
+!samples/.gitkeep
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Env/secrets
+.env
