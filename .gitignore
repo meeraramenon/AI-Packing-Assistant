@@ -13,8 +13,7 @@ __pycache__/
 *.pt
 
 # Sample photographs (private) — keep the folder, ignore its contents
-samples/*
-!samples/.gitkeep
+samples/
 
 # OS cruft
 .DS_Store
@@ -22,3 +21,4 @@ Thumbs.db
 
 # Env/secrets
 .env
+*.safetensors
